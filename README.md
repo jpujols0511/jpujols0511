@@ -2,6 +2,8 @@
 
 # Joan Pujols
 
+**Founder of [Ironroot Holdings](https://ironrootholdings.com), a New York City parent company.**
+
 **Late nights building games, engines and the systems behind them.**
 
 ![Linux](https://img.shields.io/badge/Linux-first-0d1117?style=for-the-badge&logo=linux&logoColor=c9d1d9)
@@ -12,7 +14,11 @@
 
 ---
 
-### What I'm building
+### Ironroot Holdings
+
+[Ironroot Holdings](https://ironrootholdings.com) is the parent company, based in New York City. Everything below sits under it.
+
+**Current work:** 219 commits across 39 repos.
 
 These projects are built in private for now. This page is the window in.
 
@@ -20,14 +26,28 @@ These projects are built in private for now. This page is the window in.
 <tr>
 <td width="50%" valign="top">
 
-#### 🎯 Fair Play FPS
-A competitive first-person shooter built around one promise: **no cheaters.** Tight movement, honest hit registration and fairness designed in from the first line.
+#### 📈 Veridian
+A forecasting platform that turns signals into clear, measurable predictions, and keeps an honest record of how they turn out. Live.
 
 </td>
 <td width="50%" valign="top">
 
-#### ⚙️ Sexy Engine
-A Linux-first game engine written in **Rust and Mojo**, tuned for speed and built to power my own games, from movement and collision to rendering.
+#### 👻 Data Haunt
+Live at [datahaunt.dev](https://datahaunt.dev).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎃 Spooky Numbers
+A kids' Halloween matrix-rain digit game.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎯 Fair Play
+A competitive first-person shooter built in Godot, in development. Tight movement, honest hit registration and fairness designed in from the first line. Proprietary.
 
 </td>
 </tr>
@@ -35,7 +55,28 @@ A Linux-first game engine written in **Rust and Mojo**, tuned for speed and buil
 <td width="50%" valign="top">
 
 #### 🛡️ Fair Platform
-The home for fair competitive play: where players meet, matches run and fairness is checked, built to sit behind games like Fair Play FPS.
+The anti-cheat and platform layer behind fair competitive play: where players meet, matches run and fairness is checked. In development, and proprietary.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧸 Pocket Boo
+A concept: a kid-safe AI companion spun out of Spooky Numbers.
+
+</td>
+</tr>
+</table>
+
+---
+
+### Also in the works
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ⚙️ Sexy Engine
+A Linux-first game engine written in **Rust and Mojo**, tuned for speed and built to power my own games, from movement and collision to rendering.
 
 </td>
 <td width="50%" valign="top">
@@ -46,13 +87,7 @@ The shared foundation under the Fair family, the core pieces that keep play fair
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-#### 📈 Veridian
-A forecasting platform that turns signals into clear, measurable predictions, and keeps an honest record of how they turn out.
-
-</td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" colspan="2">
 
 #### 🌑 VEYR
 A survival game set in a dark, unforgiving world. Scavenge, endure and find out what's waiting past the edge of the map.
