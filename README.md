@@ -2,7 +2,7 @@
 
 # Joan Pujols
 
-**Founder of [Ironroot Holdings](https://ironrootholdings.com), a New York City parent company.**
+**Founder of [Ironroot Technologies](https://ironrootholdings.com), a New York City parent company.**
 
 **Late nights building games, engines and the systems behind them.**
 
@@ -14,9 +14,9 @@
 
 ---
 
-### Ironroot Holdings
+### Ironroot Technologies
 
-[Ironroot Holdings](https://ironrootholdings.com) is the parent company, based in New York City. Everything below sits under it.
+[Ironroot Technologies](https://ironrootholdings.com) is the parent company, based in New York City. Everything below sits under it.
 
 **Current work:** 219 commits across 39 repos.
 
